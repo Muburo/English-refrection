@@ -26,6 +26,10 @@ def parse(s):
     date = fm["date"]
     sess = {"date": date, "mode": fm.get("mode"), "scene": fm.get("scene"),
             "cefr": m.group(1) if m else None, "score": int(m.group(2)) if m else None}
+    if fm.get("kind"):  # 新規／復習（2026-12-22〜 新しい場面の日と復習の日を交互に出す）
+        sess["kind"] = fm["kind"]
+        if fm.get("review_of"):
+            sess["review_of"] = fm["review_of"]
     phrases = []
     for i, blk in enumerate(re.split(r"\n### ", head)[1:], 1):
         title = re.sub(r"^\d+\.\s*", "", blk.split("\n")[0])
