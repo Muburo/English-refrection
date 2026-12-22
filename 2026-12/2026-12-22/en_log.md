@@ -1,0 +1,1 @@
+Good work. Thank you for supporting me. What kind of thing do you want to talk about? I'm looking at this quarter. This quote is weird because I resent the quote, so I don't accept that. I don't want to accept that. Could it be possible to double-check the quote?
